@@ -16,13 +16,6 @@ export const Hero: React.FC = () => {
           {/* Left Column: Headline & Action CTAs */}
           <div className="lg:col-span-7 flex flex-col items-start text-left space-y-6">
             
-            {/* Top Pill Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFEB3B] border border-[#FFB300] text-[#E65100] font-bold text-xs sm:text-sm shadow-xs animate-bounce-slow">
-              <span className="flex h-2 w-2 rounded-full bg-[#FF6D00] animate-pulse" />
-              <span className="font-fredoka tracking-wide">TROPICAL & REFRESCANTE 🥭</span>
-              <span className="hidden sm:inline text-[#2D241E]/70">• O Food Truck Mais Famoso da Orla</span>
-            </div>
-
             {/* Main Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#2D241E] leading-[1.1] font-fredoka tracking-tight">
               A Explosão do <br />

@@ -14,7 +14,7 @@ export const Navbar: React.FC = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-[#FFF9E6]/95 backdrop-blur-md border-b border-[#FFD54F]/40 shadow-xs transition-all">
+    <header className="sticky top-0 z-50 bg-[#FFF9E6]/95 backdrop-blur-md border-b border-[#FFD54F]/40 shadow-md transition-all">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-18">
           
@@ -46,15 +46,6 @@ export const Navbar: React.FC = () => {
 
           {/* Right Action Controls */}
           <div className="hidden sm:flex items-center gap-2 xl:gap-3 shrink-0">
-            {/* Status Badge */}
-            <div className="hidden xl:flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#4CAF50]/10 border border-[#4CAF50]/30 text-[#2E7D32] text-xs font-bold whitespace-nowrap">
-              <span className="relative flex h-2 w-2" aria-hidden="true">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#4CAF50] opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#4CAF50]"></span>
-              </span>
-              <span>Truck Aberto Hoje</span>
-            </div>
-
             {/* CTA Button */}
             <a
               href="#cardapio"
@@ -82,17 +73,9 @@ export const Navbar: React.FC = () => {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <nav
-          className="lg:hidden border-t border-[#FFD54F]/60 bg-[#FFF9E6] px-4 pt-3 pb-6 shadow-xl animate-in slide-in-from-top duration-200"
+          className="lg:hidden border-t border-[#FFD54F]/60 bg-[#FFF9E6] px-4 pt-4 pb-6 shadow-xl animate-in slide-in-from-top duration-200"
           aria-label="Navegação móvel"
         >
-          <div className="flex items-center justify-between mb-4 px-3 py-2 rounded-xl bg-[#4CAF50]/10 text-[#2E7D32] text-xs font-bold">
-            <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#4CAF50] animate-pulse" aria-hidden="true" />
-              <span>Food Truck Aberto na Orla</span>
-            </div>
-            <Sparkles className="w-3.5 h-3.5 text-[#2E7D32]" />
-          </div>
-
           <div className="flex flex-col gap-2">
             {navLinks.map((link) => (
               <a

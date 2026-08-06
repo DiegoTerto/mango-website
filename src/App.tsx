@@ -7,11 +7,10 @@ import { TestimonialsSection } from './components/TestimonialsSection';
 import { LocationSection } from './components/LocationSection';
 import { ExpansionSection } from './components/ExpansionSection';
 import { Footer } from './components/Footer';
-import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#FFFBF5] text-amber-950 font-sans selection:bg-amber-200 selection:text-amber-900 overflow-x-hidden">
+    <div className="min-h-screen bg-[#FFFBF5] text-amber-950 font-sans selection:bg-amber-200 selection:text-amber-900 overflow-x-clip">
       {/* Sticky Header */}
       <Navbar />
 
@@ -27,9 +26,6 @@ export default function App() {
 
       {/* Footer */}
       <Footer />
-
-      {/* WhatsApp Floating Action Button */}
-      <WhatsAppFloatingButton />
     </div>
   );
 }
