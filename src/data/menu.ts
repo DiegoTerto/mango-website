@@ -1,11 +1,13 @@
 import { FruitOption, CombinationOption, ToppingOption, Testimonial, TruckLocation } from '../types';
+import mangoHeroCupImg from '../assets/images/mango_hero_cup_1786023687703.jpg';
+import mangoFruitCupsImg from '../assets/images/mango_fruit_cups_1786023700441.jpg';
 
 export const FRUITS: FruitOption[] = [
   {
     id: 'manga',
     name: 'ManGo Manga',
     subtitle: 'A grande estrela tropical',
-    image: '/src/assets/images/mango_hero_cup_1786023687703.jpg',
+    image: mangoHeroCupImg,
     description: 'Manga verdinha ou no ponto perfeito, fatiada em tiras suculentas e firmes que absorvem cada gota de tempero.',
     popular: true
   },
@@ -13,7 +15,7 @@ export const FRUITS: FruitOption[] = [
     id: 'maca-verde',
     name: 'ManGo Maçã Verde',
     subtitle: 'Crocância cítrica inigualável',
-    image: '/src/assets/images/mango_fruit_cups_1786023700441.jpg',
+    image: mangoFruitCupsImg,
     description: 'Fatias de maçã verde super crocantes com o equilíbrio exato do azedinho com nossos temperos especiais.',
     popular: false
   },
@@ -21,7 +23,7 @@ export const FRUITS: FruitOption[] = [
     id: 'abacaxi',
     name: 'ManGo Abacaxi',
     subtitle: 'Doçura & Refrescância',
-    image: '/src/assets/images/mango_fruit_cups_1786023700441.jpg',
+    image: mangoFruitCupsImg,
     description: 'Cubos de abacaxi maduro e bem fresco. A combinação perfeita de caldo doce com a acidez do limão e pimentas.',
     popular: false
   }

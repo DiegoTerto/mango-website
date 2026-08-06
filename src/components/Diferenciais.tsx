@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles, Sun, ShieldCheck, Heart, HeartHandshake, Zap, UtensilsCrossed } from 'lucide-react';
+import mangoFoodTruckImg from '../assets/images/mango_food_truck_1786023712315.jpg';
 
 export const Diferenciais: React.FC = () => {
   const items = [
@@ -57,7 +58,7 @@ export const Diferenciais: React.FC = () => {
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white aspect-16/9 sm:aspect-4/3">
               <img
-                src="/src/assets/images/mango_food_truck_1786023712315.jpg"
+                src={mangoFoodTruckImg}
                 alt="Food Truck ManGo em atendimento presencial na orla"
                 className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-500"
                 referrerPolicy="no-referrer"

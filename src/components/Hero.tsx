@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles, MapPin, Star, Flame, ArrowRight, ShieldCheck, Utensils } from 'lucide-react';
+import mangoHeroCupImg from '../assets/images/mango_hero_cup_1786023687703.jpg';
 
 export const Hero: React.FC = () => {
   return (
@@ -101,7 +102,7 @@ export const Hero: React.FC = () => {
             <div className="relative z-10 w-full max-w-lg bg-white p-3 sm:p-4 rounded-3xl shadow-2xl border border-amber-200/80 transform -rotate-1 hover:rotate-0 transition-transform duration-300">
               <div className="relative rounded-2xl overflow-hidden aspect-4/3 sm:aspect-square bg-amber-50">
                 <img
-                  src="/src/assets/images/mango_hero_cup_1786023687703.jpg"
+                  src={mangoHeroCupImg}
                   alt="Copo ManGo de Manga Temperada"
                   className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
