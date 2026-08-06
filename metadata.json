@@ -1,0 +1,6 @@
+{
+  "name": "ManGo - Food Truck de Manga Temperada",
+  "description": "Landing page de alta conversão para o food truck ManGo com cardápio tropical, monte o seu copo e pedidos via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
