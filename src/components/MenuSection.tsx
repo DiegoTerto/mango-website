@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { FRUITS, COMBINATIONS, TOPPINGS } from '../data/menu';
-import { Sparkles, Check, AlertTriangle, Flame, ArrowRight, MapPin } from 'lucide-react';
+import { Sparkles, Check, AlertTriangle, Flame, MapPin } from 'lucide-react';
 import { CombinationOption, FruitOption } from '../types';
+import { CupSimulator } from './CupSimulator';
 
 export const MenuSection: React.FC = () => {
   const [selectedFruitId, setSelectedFruitId] = useState<string>('manga');
@@ -196,6 +197,11 @@ export const MenuSection: React.FC = () => {
               ))}
             </div>
           </div>
+        </div>
+
+        {/* SIMULADOR INTERATIVO DE MONTAGEM DO COPO (SEM PREÇOS) */}
+        <div className="mb-16">
+          <CupSimulator />
         </div>
 
         {/* ATENÇÃO ALÉRGICOS WARNING (EXACT PDF DISCLAIMER) */}

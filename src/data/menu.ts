@@ -76,9 +76,9 @@ export const TOPPINGS: ToppingOption[] = [
 ];
 
 export const SIZES = [
-  { id: 'P', name: 'Copo P (300ml)', price: 14.00, desc: 'Ideal para um snack rápido' },
-  { id: 'M', name: 'Copo M (500ml)', price: 20.00, desc: 'O tamanho mais pedido!', popular: true },
-  { id: 'G', name: 'Copo G (700ml)', price: 26.00, desc: 'Para compartilhar ou matar a vontade' }
+  { id: 'P', name: 'Copo P (300ml)', desc: 'Ideal para um snack rápido' },
+  { id: 'M', name: 'Copo M (500ml)', desc: 'O tamanho mais pedido!', popular: true },
+  { id: 'G', name: 'Copo G (700ml)', desc: 'Para compartilhar ou matar a vontade' }
 ];
 
 export const TESTIMONIALS: Testimonial[] = [

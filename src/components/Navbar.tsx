@@ -7,6 +7,7 @@ export const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: 'Cardápio', href: '#cardapio' },
+    { name: 'Simulador do Copo', href: '#simulador' },
     { name: 'Diferenciais', href: '#diferenciais' },
     { name: 'Depoimentos', href: '#depoimentos' },
     { name: 'Onde Estamos', href: '#localizacao' },
